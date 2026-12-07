@@ -20,7 +20,7 @@ public class ProgramaRestaurante {
         boolean pass = true;
 
         while (pass) {
-            System.out.println("\n===== SISTEMA DE PEDIDOS DO RESTAURANTE =====");
+            System.out.println("\n---------------- MENU ----------------");
             System.out.println("1 - Cadastrar pedido");
             System.out.println("2 - Pesquisar pedido por código");
             System.out.println("3 - Pesquisar pedidos por cliente");
@@ -88,9 +88,9 @@ public class ProgramaRestaurante {
 
             } else if (option.equals("5")) {
                 System.out.print("Digite o código do pedido para remover: ");
-                String codigo = reader.nextLine();
+                String code = reader.nextLine();
                 try {
-                    system.removeOrder(codigo);
+                    system.removeOrder(code);
                     System.out.println("Pedido removido com sucesso!");
                 } catch (PedidoInexistenteException e) {
                     System.out.println("Erro: " + e.getMessage());
