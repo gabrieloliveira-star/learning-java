@@ -16,7 +16,7 @@ public class Pedido {
         this.quantity = quantity;
         this.itemPrice = itemPrice;
     }
-    //gets e sets
+
     public String getCode(){
         return code;
     }
@@ -47,7 +47,7 @@ public class Pedido {
     public void setItemPrice(double itemPrice){
         this.itemPrice = itemPrice;
     }
-    //outros
+
     public double orderValue(){
         return this.quantity * this.itemPrice;
     }

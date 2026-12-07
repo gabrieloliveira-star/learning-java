@@ -74,8 +74,8 @@ public class SistemaRestaurante implements RestauranteInterface {
         List<String> lines = this.recorder.archiveTextReader(this.archiveName);
         this.orders.clear();
         for (String line : lines) {
-            if (!line.trim().isEmpty()) {
-                String[] data = line.split(";");
+            String[] data = line.split(";");
+            if (data.length == 5) {
                 String code = data[0];
                 String clientName = data[1];
                 String menuItem = data[2];
