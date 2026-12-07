@@ -1,0 +1,3 @@
+001;Gabriel;pudim;2;7.5
+002;josi;pavê;1;10.0
+003;Marcelly;bolo;1;15.0
